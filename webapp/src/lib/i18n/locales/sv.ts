@@ -784,7 +784,7 @@ const sv: Record<string, string> = {
   "txt_master_password_changed_signing_out_everywhere": "Huvudlösenordet ändrat. Loggar ut från alla enheter.",
   "txt_master_password_is_required": "Huvudlösenord krävs",
   "txt_master_password_is_required_2": "Huvudlösenord krävs.",
-  "txt_master_password_must_be_at_least_12_chars": "Huvudlösenordet måste vara minst 12 tecken",
+  "txt_master_password_must_be_at_least_8_chars": "Huvudlösenordet måste vara minst 8 tecken",
   "txt_master_password_verify_failed": "Verifiering av huvudlösenordet misslyckades",
   "txt_master_password_reprompt": "Huvudlösenord uppmaning",
   "txt_master_password_reprompt_2": "Huvudlösenord uppmaning",

@@ -787,7 +787,7 @@ const zhCN: Record<string, string> = {
   "txt_master_password_changed_signing_out_everywhere": "主密码已修改，正在退出所有设备",
   "txt_master_password_is_required": "主密码不能为空",
   "txt_master_password_is_required_2": "请输入主密码",
-  "txt_master_password_must_be_at_least_12_chars": "主密码至少需要 12 个字符",
+  "txt_master_password_must_be_at_least_8_chars": "主密码至少需要 8 个字符",
   "txt_master_password_verify_failed": "主密码验证失败",
   "txt_master_password_reprompt": "主密码二次确认",
   "txt_master_password_reprompt_2": "主密码二次确认",

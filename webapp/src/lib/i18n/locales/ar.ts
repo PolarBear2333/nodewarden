@@ -837,7 +837,7 @@ const ar: Record<string, string> = {
   "txt_master_password_changed_signing_out_everywhere": "تم تغيير كلمة المرور الرئيسية. جارٍ تسجيل الخروج من جميع الأجهزة.",
   "txt_master_password_is_required": "كلمة المرور الرئيسية مطلوبة",
   "txt_master_password_is_required_2": "كلمة المرور الرئيسية مطلوبة.",
-  "txt_master_password_must_be_at_least_12_chars": "يجب أن تكون كلمة المرور الرئيسية 12 حرفًا على الأقل",
+  "txt_master_password_must_be_at_least_8_chars": "يجب أن تكون كلمة المرور الرئيسية 8 أحرف على الأقل",
   "txt_master_password_verify_failed": "تعذّر التحقق من كلمة المرور الرئيسية",
   "txt_master_password_reprompt": "إعادة طلب كلمة المرور الرئيسية",
   "txt_master_password_reprompt_2": "إعادة طلب كلمة المرور الرئيسية",

@@ -784,7 +784,7 @@ const it: Record<string, string> = {
   "txt_master_password_changed_signing_out_everywhere": "Master Password modificata. Disconnessione da tutti i dispositivi.",
   "txt_master_password_is_required": "La Master Password è obbligatoria",
   "txt_master_password_is_required_2": "La Master Password è obbligatoria.",
-  "txt_master_password_must_be_at_least_12_chars": "La Master Password deve avere almeno 12 caratteri",
+  "txt_master_password_must_be_at_least_8_chars": "La Master Password deve avere almeno 8 caratteri",
   "txt_master_password_verify_failed": "Verifica Master Password fallita",
   "txt_master_password_reprompt": "Richiesta Master Password",
   "txt_master_password_reprompt_2": "Richiesta Master Password",

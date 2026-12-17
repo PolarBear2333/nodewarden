@@ -784,7 +784,7 @@ const es: Record<string, string> = {
   "txt_master_password_changed_signing_out_everywhere": "Contraseña maestra cambiada. Cerrando sesión en todos los dispositivos.",
   "txt_master_password_is_required": "La contraseña maestra es obligatoria",
   "txt_master_password_is_required_2": "La contraseña maestra es obligatoria.",
-  "txt_master_password_must_be_at_least_12_chars": "La contraseña maestra debe tener al menos 12 caracteres",
+  "txt_master_password_must_be_at_least_8_chars": "La contraseña maestra debe tener al menos 8 caracteres",
   "txt_master_password_verify_failed": "Error al verificar la contraseña maestra",
   "txt_master_password_reprompt": "Solicitar contraseña maestra de nuevo",
   "txt_master_password_reprompt_2": "Solicitar contraseña maestra de nuevo",

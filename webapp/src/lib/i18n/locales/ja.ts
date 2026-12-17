@@ -837,7 +837,7 @@ const ja: Record<string, string> = {
   "txt_master_password_changed_signing_out_everywhere": "マスターパスワードを変更しました。すべてのデバイスからログアウトします。",
   "txt_master_password_is_required": "マスターパスワードは必須です",
   "txt_master_password_is_required_2": "マスターパスワードは必須です。",
-  "txt_master_password_must_be_at_least_12_chars": "マスターパスワードは 12 文字以上にしてください",
+  "txt_master_password_must_be_at_least_8_chars": "マスターパスワードは 8 文字以上にしてください",
   "txt_master_password_verify_failed": "マスターパスワードを確認できませんでした",
   "txt_master_password_reprompt": "マスターパスワードの再確認",
   "txt_master_password_reprompt_2": "マスターパスワードの再確認",

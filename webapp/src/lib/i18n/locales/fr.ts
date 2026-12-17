@@ -784,7 +784,7 @@ const fr: Record<string, string> = {
   "txt_master_password_changed_signing_out_everywhere": "Le mot de passe maître a été modifié. Déconnexion de tous les appareils.",
   "txt_master_password_is_required": "Le mot de passe maître est requis",
   "txt_master_password_is_required_2": "Le mot de passe maître est requis.",
-  "txt_master_password_must_be_at_least_12_chars": "Le mot de passe maître doit comporter au moins 12 caractères",
+  "txt_master_password_must_be_at_least_8_chars": "Le mot de passe maître doit comporter au moins 8 caractères",
   "txt_master_password_verify_failed": "La vérification du mot de passe maître a échoué",
   "txt_master_password_reprompt": "Demande de mot de passe maître",
   "txt_master_password_reprompt_2": "Demande de mot de passe maître",

@@ -784,7 +784,7 @@ const de: Record<string, string> = {
   "txt_master_password_changed_signing_out_everywhere": "Master-Passwort geändert. Melde alle Geräte ab.",
   "txt_master_password_is_required": "Master-Passwort ist erforderlich",
   "txt_master_password_is_required_2": "Master-Passwort ist erforderlich.",
-  "txt_master_password_must_be_at_least_12_chars": "Master-Passwort muss mindestens 12 Zeichen lang sein",
+  "txt_master_password_must_be_at_least_8_chars": "Master-Passwort muss mindestens 8 Zeichen lang sein",
   "txt_master_password_verify_failed": "Überprüfung des Master-Passworts fehlgeschlagen",
   "txt_master_password_reprompt": "Master-Passwort erneute Abfrage",
   "txt_master_password_reprompt_2": "Master-Passwort erneute Abfrage",
