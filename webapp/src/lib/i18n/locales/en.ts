@@ -852,7 +852,7 @@ const en: Record<string, string> = {
   "txt_name_is_required": "Name is required",
   "txt_new_password": "New Password",
   "txt_nothing_to_copy": "Nothing to copy",
-  "txt_new_password_must_be_at_least_12_chars": "New password must be at least 12 chars",
+  "txt_new_password_must_be_at_least_8_chars": "New password must be at least 8 chars",
   "txt_new_passwords_do_not_match": "New passwords do not match",
   "txt_new_send": "New Send",
   "txt_next": "Next",

@@ -799,7 +799,7 @@ const sv: Record<string, string> = {
   "txt_name_is_required": "Namn krävs",
   "txt_new_password": "Nytt lösenord",
   "txt_nothing_to_copy": "Inget att kopiera",
-  "txt_new_password_must_be_at_least_12_chars": "Nytt lösenord måste vara minst 12 tecken",
+  "txt_new_password_must_be_at_least_8_chars": "Nytt lösenord måste vara minst 8 tecken",
   "txt_new_passwords_do_not_match": "De nya lösenorden stämmer inte överens",
   "txt_new_send": "Ny sändning",
   "txt_next": "Nästa",

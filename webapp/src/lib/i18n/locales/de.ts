@@ -799,7 +799,7 @@ const de: Record<string, string> = {
   "txt_name_is_required": "Name ist erforderlich",
   "txt_new_password": "Neues Passwort",
   "txt_nothing_to_copy": "Nichts zu kopieren",
-  "txt_new_password_must_be_at_least_12_chars": "Das neue Passwort muss mindestens 12 Zeichen lang sein",
+  "txt_new_password_must_be_at_least_8_chars": "Das neue Passwort muss mindestens 8 Zeichen lang sein",
   "txt_new_passwords_do_not_match": "Die neuen Passwörter stimmen nicht überein",
   "txt_new_send": "Neue Sendung",
   "txt_next": "Weiter",

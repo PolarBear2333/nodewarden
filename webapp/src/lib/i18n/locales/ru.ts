@@ -799,7 +799,7 @@ const ru: Record<string, string> = {
   "txt_name_is_required": "Требуется имя",
   "txt_new_password": "Новый пароль",
   "txt_nothing_to_copy": "Нечего копировать",
-  "txt_new_password_must_be_at_least_12_chars": "Новый пароль должен содержать не менее 12 символов.",
+  "txt_new_password_must_be_at_least_8_chars": "Новый пароль должен содержать не менее 8 символов.",
   "txt_new_passwords_do_not_match": "Новые пароли не совпадают",
   "txt_new_send": "Новая отправка",
   "txt_next": "Далее",

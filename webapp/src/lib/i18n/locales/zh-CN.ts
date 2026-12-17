@@ -802,7 +802,7 @@ const zhCN: Record<string, string> = {
   "txt_name_is_required": "名称不能为空",
   "txt_new_password": "新密码",
   "txt_nothing_to_copy": "没有可复制的内容",
-  "txt_new_password_must_be_at_least_12_chars": "新密码至少需要 12 个字符",
+  "txt_new_password_must_be_at_least_8_chars": "新密码至少需要 8 个字符",
   "txt_new_passwords_do_not_match": "两次输入的新密码不一致",
   "txt_new_send": "新建 Send",
   "txt_next": "下一页",

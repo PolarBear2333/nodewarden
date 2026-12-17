@@ -852,7 +852,7 @@ const zhTW: Record<string, string> = {
   "txt_name_is_required": "名稱不能為空",
   "txt_new_password": "新密碼",
   "txt_nothing_to_copy": "沒有可複製的內容",
-  "txt_new_password_must_be_at_least_12_chars": "新密碼至少需要 12 個字元",
+  "txt_new_password_must_be_at_least_8_chars": "新密碼至少需要 8 個字元",
   "txt_new_passwords_do_not_match": "兩次輸入的新密碼不一致",
   "txt_new_send": "新增 Send",
   "txt_next": "下一頁",

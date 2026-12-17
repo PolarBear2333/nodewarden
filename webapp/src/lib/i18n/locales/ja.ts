@@ -852,7 +852,7 @@ const ja: Record<string, string> = {
   "txt_name_is_required": "名前は必須です",
   "txt_new_password": "新しいパスワード",
   "txt_nothing_to_copy": "コピーする内容がありません",
-  "txt_new_password_must_be_at_least_12_chars": "新しいパスワードは 12 文字以上にしてください",
+  "txt_new_password_must_be_at_least_8_chars": "新しいパスワードは 8 文字以上にしてください",
   "txt_new_passwords_do_not_match": "新しいパスワードが一致しません",
   "txt_new_send": "新しい Send",
   "txt_next": "次へ",

@@ -852,7 +852,7 @@ const ar: Record<string, string> = {
   "txt_name_is_required": "الاسم مطلوب",
   "txt_new_password": "كلمة مرور جديدة",
   "txt_nothing_to_copy": "لا يوجد شيء للنسخ",
-  "txt_new_password_must_be_at_least_12_chars": "يجب أن تتكون كلمة المرور الجديدة من 12 حرفًا على الأقل",
+  "txt_new_password_must_be_at_least_8_chars": "يجب أن تتكون كلمة المرور الجديدة من 8 أحرف على الأقل",
   "txt_new_passwords_do_not_match": "كلمات المرور الجديدة غير متطابقة",
   "txt_new_send": "إرسال جديد",
   "txt_next": "التالي",
